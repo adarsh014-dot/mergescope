@@ -1,8 +1,8 @@
 # MergeScope
 
-> **Learning project.** Coursework for DAA Unit 1, built as a study exercise.
+> **Learning project.** Coursework for DAA Unit 1 (merge sort recursion tree), built with AI assistance as a study exercise.
 >
-> Not production code — this is a study project, and the README documents what I learned.
+> Not production code — I used it to study merge sort and how to instrument an algorithm, not as a deliverable I wrote by hand.
 
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
